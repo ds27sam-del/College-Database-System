@@ -1,0 +1,13 @@
+# College Data Management System
+
+## 📝 Description
+A centralized system to manage college-related data, including student enrollment, faculty details, and department records.
+
+## ✨ Features
+* **Student Enrollment:** Easy registration and profile management.
+* **Department Sorting:** View data based on specific academic departments.
+* **Record Integrity:** Validates input to ensure data accuracy.
+
+## 🚀 Tech Stack
+* Python
+* Database management logic
